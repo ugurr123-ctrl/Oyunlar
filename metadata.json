@@ -1,0 +1,6 @@
+{
+  "name": "Party Box — Blok Ekibi & Kule Kapışması",
+  "description": "Party Box için Türkçe ve mobilde oynanabilir iki yerel oyun önizlemesi: ortak kule kurma oyunu Blok Ekibi ve fiziksel denge rekabeti Kule Kapışması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
